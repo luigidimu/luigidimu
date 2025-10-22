@@ -19,8 +19,8 @@
   Repo: (coming soon)
 
 ### 🔹 Data Science & Credit Risk
+- ✅ **Time Series Forecasting (ARIMA)** — Analisi e previsione con modello SARIMA sul dataset `AirPassengers`. Selezione del modello via AIC/BIC e diagnostica dei residui. Repos: [progetto-serie-storiche-R](https://github.com/luigidimu/Serie-storiche-R)
 - 🛠️ **Credit Default Prediction** — Logit vs Random Forest su dataset UCI; pipeline ML, metriche (AUC, F1), explainability.
-- 🔜 **Time Series Forecasting** — ARIMA/GARCH vs LSTM su dati finanziari.
 
 ### 🔹 Risk Reporting & Visualization
 - 🔜 **Risk Dashboard** — Power BI dashboard (VaR, Duration, Sharpe).

@@ -1,33 +1,32 @@
-# 👋 Hi, I'm Luigi
+# Luigi Di Muzio
 
-🎓 MSc Finance & Insurance (Sapienza University of Rome)  
-📊 Interested in Quantitative Finance, Risk Management, and Data Science  
-💻 Skills: Python (scikit-learn, pandas, statsmodels), MATLAB, R, Excel/VBA, Power BI  
+Consulente finanziario a Roma, laurea magistrale in Finanza e Assicurazioni alla Sapienza. Costruisco strumenti che trasformano i dati di mercato in risposte leggibili: si aprono nel browser, senza installare nulla.
 
----
+**[Prova gli strumenti](https://progetti.luigidimuzio.it)** · [Chi sono](https://luigidimuzio.it) · [LinkedIn](https://www.linkedin.com/in/luigidimuzio) · [luigi.dimuzio.work@gmail.com](mailto:luigi.dimuzio.work@gmail.com)
 
-## 🚀 Projects Portfolio
+## Progetti
 
-**Status legend:** ✅ Completed · 🛠️ Ongoing · 🔜 Planned
+**[Calcoli di finanza, verificati](https://github.com/luigidimu/calcoli-finanza)** · TypeScript, Python, R  
+I motori dietro il mio sito: VaR, opzioni, BTP, GARCH, DCF e altri. 116 test, in gran parte confronti con le librerie di Python e R.
 
-### 🔹 Quantitative Finance
-- ✅ **Value-at-Risk Portfolio** — *Parametric, Historical, Monte Carlo* su portafoglio reale con input interattivo dei ticker.  
-  Output: VaR di portafoglio a 95/99%, confronto tra metodi, grafici e report.  
-  Repo: [var-portfolio](https://github.com/luigidimu/var-portfolio)
+**[VaR multi-asset](https://github.com/luigidimu/VaR-Portfolio)** · Python  
+Quanto può perdere un portafoglio in un giorno, con quattro metodi, cambio e criptovalute. [Provalo](https://progetti.luigidimuzio.it/strumenti/var-multi-asset)
 
-- 🛠️ **Option Pricing** — Black-Scholes, Binomiale, Monte Carlo, Greeks, confronto modelli.  
-  Repo: (coming soon)
+**[Volatilità dell'S&P 500](https://github.com/luigidimu/analisi-sp500-garch)** · R  
+Un GJR-GARCH mostra che i ribassi agitano il mercato più dei rialzi. [Provalo](https://progetti.luigidimuzio.it/strumenti/garch-sp500)
 
-### 🔹 Data Science & Credit Risk
-- ✅ **Financial Volatility Modeling (ARMA-GARCH)** — Analisi della volatilità dell'S&P 500 (`^GSPC`). Confronta modelli `sGARCH` e `gjrGARCH` per catturare l'effetto leva (`gamma1`). Il modello finale `ARMA-gjrGARCH` è selezionato tramite AIC/BIC e usato per il forecast del rischio (volatilità). Repo: [ARMA-GARCH SP500](https://github.com/luigidimu/analisi-sp500-garch)
-- ✅ **Time Series Forecasting (ARIMA)** — Analisi e previsione con modello SARIMA sul dataset `AirPassengers`. Selezione del modello via AIC/BIC e diagnostica dei residui. Repo: [progetto-serie-storiche-R](https://github.com/luigidimu/Serie-storiche-R)
-- 🛠️ **Credit Default Prediction** — Logit vs Random Forest su dataset UCI; pipeline ML, metriche (AUC, F1), explainability.
+**[Previsione di serie stagionali](https://github.com/luigidimu/Serie-storiche-R)** · R  
+Un SARIMA messo alla prova su due anni che non ha visto. [Provalo](https://progetti.luigidimuzio.it/strumenti/arima-airpassengers)
 
-### 🔹 Risk Reporting & Visualization
-- 🔜 **Risk Dashboard** — Power BI dashboard (VaR, Duration, Sharpe).
-- 🔜 **Excel Monte Carlo Simulator** — Tool interattivo per analisi rischio portafoglio.
+**[Rassegna finanziaria su Telegram](https://github.com/luigidimu/rassegna-finanziaria-telegram)** · Python  
+Ogni mattina legge i feed, sceglie le notizie che contano e le riassume.
 
+**[Senda](https://github.com/luigidimu/senda)** · JavaScript  
+Un'app per leggere idee brevi dai libri: 216 libri, 1.745 schede. [Aprila](https://luigidimu.github.io/senda/)
 
----
+**Tesi magistrale**  
+Regressione logistica contro machine learning per stimare chi salterà la prossima rata, su 30.000 clienti. [Provala](https://progetti.luigidimuzio.it/strumenti/rischio-credito)
 
-📫 Reach me at [LinkedIn](https://linkedin.com/in/luigidimuzio) or [email](mailto:luigi.dimu@gmail.com)
+## Come lavoro
+
+I progetti del 2026 li costruisco con agenti AI, soprattutto Claude e Antigravity. Io scelgo il problema, decido il metodo e controllo i risultati. Quando un numero conta, lo faccio ricalcolare in un altro linguaggio e confronto.

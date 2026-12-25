@@ -16,10 +16,10 @@ Quanto può perdere un portafoglio in un giorno, con quattro metodi, cambio e cr
 Un GJR-GARCH mostra che i ribassi agitano il mercato più dei rialzi. [Provalo](https://progetti.luigidimuzio.it/strumenti/garch-sp500)
 
 **[Previsione di serie stagionali](https://github.com/luigidimu/Serie-storiche-R)** · R  
-Un SARIMA messo alla prova su due anni che non ha visto. [Provalo](https://progetti.luigidimuzio.it/strumenti/arima-airpassengers)
+Prevede i passeggeri aerei su una serie storica classica, dal 1949 al 1960. Provato su due anni che non aveva visto, il modello SARIMA sbaglia in media del 6,5%. [Provalo](https://progetti.luigidimuzio.it/strumenti/arima-airpassengers)
 
 **[Rassegna finanziaria su Telegram](https://github.com/luigidimu/rassegna-finanziaria-telegram)** · Python  
-Ogni mattina legge i feed, sceglie le notizie che contano e le riassume.
+Un bot che legge i feed, sceglie le notizie che contano e le riassume. Ora il mio è spento; il codice si può installare.
 
 **[Senda](https://github.com/luigidimu/senda)** · JavaScript  
 Un'app per leggere idee brevi dai libri: 216 libri, 1.745 schede. [Aprila](https://luigidimu.github.io/senda/)
@@ -29,4 +29,4 @@ Regressione logistica contro machine learning per stimare chi salterà la prossi
 
 ## Come lavoro
 
-I progetti del 2026 li costruisco con agenti AI, soprattutto Claude e Antigravity. Io scelgo il problema, decido il metodo e controllo i risultati. Quando un numero conta, lo faccio ricalcolare in un altro linguaggio e confronto.
+I progetti del 2026 li costruisco con agenti AI, soprattutto Claude e Antigravity. Con Claude ho rivisto anche i tre nati nel 2025: VaR, S&P 500 e serie stagionali. Io scelgo il problema, decido il metodo e controllo i risultati. Quando un numero conta, lo faccio ricalcolare in un altro linguaggio e confronto.
